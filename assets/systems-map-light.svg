@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="254" viewBox="0 0 880 254" role="img" aria-label="Applied AI Systems Portfolio Map">
+  <rect width="880" height="254" rx="12" fill="#F8FAFC" stroke="#CBD5E1"/>
+
+  <text x="24" y="30" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.0">SYSTEMS ARCHITECTURE &amp; CAPABILITY MAP</text>
+  <line x1="24" y1="42" x2="856" y2="42" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Column 1 -->
+  <rect x="20" y="56" width="272" height="182" rx="10" fill="#FFFFFF" stroke="#BAE6FD"/>
+  <text x="36" y="80" fill="#0E7490" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.6">AGENT SAFETY &amp; VERIFICATION</text>
+
+  <rect x="34" y="94" width="244" height="40" rx="6" fill="#F0F9FF" stroke="#E0F2FE"/>
+  <text x="46" y="112" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700">PROVECODE</text>
+  <text x="46" y="127" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">Test-weakening guard · CLI &amp; GH Action</text>
+
+  <rect x="34" y="142" width="244" height="40" rx="6" fill="#F0F9FF" stroke="#E0F2FE"/>
+  <text x="46" y="160" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700">Proxy AI <tspan font-size="10.5" font-weight="600" fill="#0284C7">(Active)</tspan></text>
+  <text x="46" y="175" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">CaMeL Dual-LLM · Agent Intent Firewall</text>
+
+  <rect x="34" y="190" width="244" height="40" rx="6" fill="#F0F9FF" stroke="#E0F2FE"/>
+  <text x="46" y="208" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700">PromptAegis</text>
+  <text x="46" y="223" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">RBAC · Policy Engine · Forensic Trace</text>
+
+  <!-- Column 2 -->
+  <rect x="304" y="56" width="272" height="182" rx="10" fill="#FFFFFF" stroke="#A7F3D0"/>
+  <text x="320" y="80" fill="#047857" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.6">GROUNDED &amp; MULTIMODAL AI</text>
+
+  <rect x="318" y="94" width="244" height="62" rx="6" fill="#ECFDF5" stroke="#D1FAE5"/>
+  <text x="330" y="114" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">BriefReady <tspan font-size="10.5" font-weight="600" fill="#059669">· Live</tspan></text>
+  <text x="330" y="131" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Zero-hallucination brief verification</text>
+  <text x="330" y="147" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">Next.js 16 · AI SDK · Zod · Playwright</text>
+
+  <rect x="318" y="166" width="244" height="64" rx="6" fill="#ECFDF5" stroke="#D1FAE5"/>
+  <text x="330" y="186" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Scam Second Opinion <tspan font-size="10.5" font-weight="600" fill="#059669">· Live</tspan></text>
+  <text x="330" y="203" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">WhatsApp / TG / Web scam verifier</text>
+  <text x="330" y="219" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">SEBI/RBI · Safe Browsing · EN/HI/TA</text>
+
+  <!-- Column 3 -->
+  <rect x="588" y="56" width="272" height="182" rx="10" fill="#FFFFFF" stroke="#C7D2FE"/>
+  <text x="604" y="80" fill="#4338CA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.6">APPLIED ML &amp; FULL-STACK</text>
+
+  <rect x="602" y="94" width="244" height="40" rx="6" fill="#EEF2FF" stroke="#E0E7FF"/>
+  <text x="614" y="112" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700">StudyBuddy</text>
+  <text x="614" y="127" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">RAG · Adaptive Roadmaps · FastAPI/React</text>
+
+  <rect x="602" y="142" width="244" height="40" rx="6" fill="#EEF2FF" stroke="#E0E7FF"/>
+  <text x="614" y="160" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700">Route Resilience</text>
+  <text x="614" y="175" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">ISRO NNRMS PS4 · Graph Fragility</text>
+
+  <rect x="602" y="190" width="244" height="40" rx="6" fill="#EEF2FF" stroke="#E0E7FF"/>
+  <text x="614" y="208" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700">EaglesEye-AI &amp; PromptGuard</text>
+  <text x="614" y="223" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">Clinical Alerting · Decision Security</text>
+</svg>

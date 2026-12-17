@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="230" viewBox="0 0 880 230" role="img" aria-label="Shriram Baskaran — Applied AI Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1018"/>
+      <stop offset="55%" stop-color="#0F1724"/>
+      <stop offset="100%" stop-color="#0B131E"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="18%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="85%" cy="75%" r="50%">
+      <stop offset="0%" stop-color="#3FB950" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#3FB950" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#3FB950"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect width="880" height="230" rx="14" fill="url(#bg)"/>
+  <rect width="880" height="230" rx="14" fill="url(#grid)"/>
+  <rect width="880" height="230" rx="14" fill="url(#glowLeft)"/>
+  <rect width="880" height="230" rx="14" fill="url(#glowRight)"/>
+  <rect x="0.5" y="0.5" width="879" height="229" rx="14" fill="none" stroke="#263244"/>
+  <rect x="28" y="0" width="824" height="2.5" rx="1.25" fill="url(#accentLine)"/>
+
+  <rect x="32" y="24" width="286" height="26" rx="13" fill="#111C2B" stroke="#24354A"/>
+  <circle cx="48" cy="37" r="4.5" fill="#3FB950"/>
+  <text x="61" y="41" fill="#A7F3D0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.6">APPLIED AI ENGINEER · OPEN TO ROLES</text>
+
+  <text x="848" y="41" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">@Shriram28Baskar</text>
+
+  <text x="32" y="92" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.6">Shriram Baskaran</text>
+  <text x="32" y="120" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">Building AI systems that don't silently fail, hallucinate requirements, or get hijacked.</text>
+
+  <line x1="32" y1="142" x2="848" y2="142" stroke="#1E293B" stroke-width="1"/>
+
+  <rect x="32" y="156" width="262" height="54" rx="9" fill="#0F1724" stroke="#223044"/>
+  <rect x="32" y="156" width="3.5" height="54" rx="2" fill="#22D3EE"/>
+  <text x="48" y="177" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">01 · AGENT SECURITY</text>
+  <text x="48" y="197" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Dual-LLM Isolation &amp; Tool Gateways</text>
+
+  <rect x="309" y="156" width="262" height="54" rx="9" fill="#0F1724" stroke="#223044"/>
+  <rect x="309" y="156" width="3.5" height="54" rx="2" fill="#3FB950"/>
+  <text x="325" y="177" fill="#3FB950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">02 · VERIFICATION &amp; EVALS</text>
+  <text x="325" y="197" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Test Integrity &amp; Quote Fidelity</text>
+
+  <rect x="586" y="156" width="262" height="54" rx="9" fill="#0F1724" stroke="#223044"/>
+  <rect x="586" y="156" width="3.5" height="54" rx="2" fill="#818CF8"/>
+  <text x="602" y="177" fill="#A5B4FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">03 · MULTIMODAL SYSTEMS</text>
+  <text x="602" y="197" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Voice, WhatsApp &amp; Civic AI</text>
+</svg>

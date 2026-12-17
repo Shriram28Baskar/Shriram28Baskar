@@ -1,82 +1,155 @@
 <div align="center">
 
-<img src="assets/hero-banner.svg" alt="Shriram Baskaran — Applied AI Engineer" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-banner-light.svg" />
+  <img src="assets/hero-banner-dark.svg" alt="Shriram Baskaran — Applied AI Engineer" width="100%" />
+</picture>
 
-<br/>
+<br/><br/>
 
-<img src="assets/proof-strip.svg" alt="Verified Engineering Metrics" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/proof-strip-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/proof-strip-light.svg" />
+  <img src="assets/proof-strip-dark.svg" alt="Verified Engineering Metrics" width="100%" />
+</picture>
+
+<br/><br/>
 
 <p>
-  <strong>Live Deployments:</strong>
+  <strong>Live Apps:</strong>&nbsp;
   <a href="https://provecode.vercel.app"><strong>PROVECODE</strong></a> &nbsp;·&nbsp;
   <a href="https://brief-ready-smoky.vercel.app"><strong>BriefReady</strong></a>
   (<a href="https://brief-ready-smoky.vercel.app/evidence">Eval Evidence</a>) &nbsp;·&nbsp;
   <a href="https://scam-second-opinion-two.vercel.app"><strong>Scam Second Opinion</strong></a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://github.com/Shriram28Baskar?tab=repositories"><strong>All 19 Repositories →</strong></a>
 </p>
 
 </div>
 
 ---
 
-### Applied AI Thesis
+### Applied AI Engineering Thesis
 
-> **Most AI prototypes fail at the boundaries—when untrusted inputs hijack tool calls, models silently loosen their own checks, or outputs aren't grounded in verifiable evidence.**
-> I engineer Applied AI systems around **architectural isolation, deterministic guardrails, and reproducible evaluations**.
+> **Most AI prototypes break at the boundaries—when untrusted inputs hijack tool calls, coding agents silently weaken tests, or outputs aren't grounded in verifiable evidence.**
+> I engineer AI systems around **architectural isolation, deterministic guardrails, and reproducible evaluation harnesses**.
+
+<br/>
 
 <div align="center">
-<img src="assets/systems-map.svg" alt="Applied AI Systems Portfolio Map" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/systems-map-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/systems-map-light.svg" />
+  <img src="assets/systems-map-dark.svg" alt="Applied AI Systems Portfolio Map" width="100%" />
+</picture>
 </div>
 
 ---
 
 ### Flagship Systems
 
-#### 1. [PROVECODE](https://github.com/Shriram28Baskar/provecode) · [Live Demo](https://provecode.vercel.app)
-**Catches AI coding agents that quietly weaken tests to make broken changes pass.**
-- **The Problem:** When an agent edits both code and tests, assertion-counting tools miss count-preserving downgrades (e.g., replacing `== 80.00` with `>= 0`).
-- **What I Built:** Contract-linked test-integrity verification delivered as a Python CLI, GitHub Action, and pre-commit hook (`pytest`/`unittest`), paired with [provecode-action-demo](https://github.com/Shriram28Baskar/provecode-action-demo).
-- **Verified Proof:** Caught **36/37 (97%)** count-preserving weakenings vs. **7/37 (19%)** for the count-based baseline on the Tier A held-out split (`p = 3.7e-09`), with **0/6** legitimate edits blocked.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Shriram28Baskar/provecode">
+        <img src="assets/card-provecode.svg" alt="PROVECODE — Test Integrity Verification" width="100%" />
+      </a>
+      <br/><br/>
+      <strong><a href="https://github.com/Shriram28Baskar/provecode">PROVECODE</a></strong> · <a href="https://provecode.vercel.app">Live Demo</a> · <a href="https://github.com/Shriram28Baskar/provecode-action-demo">CI Fixture</a><br/>
+      Catches AI coding agents that quietly weaken tests (e.g., <code>== 80.00</code> → <code>&gt;= 0</code>) while keeping assertion counts green.<br/>
+      <sub><strong>Proof:</strong> <strong>97%</strong> (36/37) count-preserving weakenings caught vs. <strong>19%</strong> baseline (<code>p = 3.7e-09</code>) · CLI, GitHub Action, pre-commit · Python, pytest</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Shriram28Baskar/Brief_Ready">
+        <img src="assets/card-briefready.svg" alt="BriefReady — Grounded Scope Pipeline" width="100%" />
+      </a>
+      <br/><br/>
+      <strong><a href="https://github.com/Shriram28Baskar/Brief_Ready">BriefReady</a></strong> · <a href="https://brief-ready-smoky.vercel.app">Live App</a> · <a href="https://brief-ready-smoky.vercel.app/evidence">Evidence</a><br/>
+      Turns messy WhatsApp/audio client requests into verified project briefs—without inventing a single requirement.<br/>
+      <sub><strong>Proof:</strong> <strong>100% quote fidelity</strong>, prompt-injection defense, AI → rules fallback, <strong>817 unit + 175 E2E tests</strong> · Next.js 16, Vercel AI SDK, Gemini, Zod</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Shriram28Baskar/Scam_Second_Opinion">
+        <img src="assets/card-scam.svg" alt="Scam Second Opinion — Multilingual Verification" width="100%" />
+      </a>
+      <br/><br/>
+      <strong><a href="https://github.com/Shriram28Baskar/Scam_Second_Opinion">Scam Second Opinion</a></strong> · <a href="https://scam-second-opinion-two.vercel.app">Web Checker</a><br/>
+      WhatsApp, Telegram &amp; Web scam checker in English, Hindi &amp; Tamil backed by SEBI/RBI registries, domain age, Safe Browsing &amp; guardian alerts.<br/>
+      <sub><strong>Proof:</strong> Benchmarked on a <strong>404-item multimodal dataset</strong> · Vitest, PGlite DB tests, Playwright + axe · TypeScript, Next.js, Supabase, Gemini</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Shriram28Baskar/Proxy_AI">
+        <img src="assets/card-proxy.svg" alt="Proxy AI — CaMeL Dual-LLM and AIF" width="100%" />
+      </a>
+      <br/><br/>
+      <strong><a href="https://github.com/Shriram28Baskar/Proxy_AI">Proxy AI</a></strong> <em>(Active Build · M0–M1b Complete)</em><br/>
+      Voice-first Indian-language citizen portal agent with CaMeL-inspired Dual-LLM isolation, a standalone <strong>Agent Intent Firewall (<code>aif</code>)</strong>, and spoken consent.<br/>
+      <sub><strong>Progress:</strong> <strong>443+ passing tests</strong> across LiteLLM routing, sandboxed FastAPI/HTMX clones, UI drift, and default-deny Chromium policies</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Shriram28Baskar/StudyBuddy">
+        <img src="assets/card-studybuddy.svg" alt="StudyBuddy — Adaptive RAG Platform" width="100%" />
+      </a>
+      <br/><br/>
+      <strong><a href="https://github.com/Shriram28Baskar/StudyBuddy">StudyBuddy</a></strong><br/>
+      Full-stack AI learning brain combining semantic document RAG, adaptive weekly study roadmaps driven by MCQ performance, and burnout analytics.<br/>
+      <sub><strong>Stack:</strong> FastAPI · React 18 · Vite · Firebase · Docker Compose · GitHub Actions CI (Pytest + Vitest)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Shriram28Baskar/route-resilience">
+        <img src="assets/card-route.svg" alt="Route Resilience — ISRO NNRMS PS4" width="100%" />
+      </a>
+      <br/><br/>
+      <strong><a href="https://github.com/Shriram28Baskar/route-resilience">Route Resilience</a></strong> <em>(ISRO NNRMS PS4)</em><br/>
+      Graph-theoretic urban road criticality and cascading-failure analysis identifying chokepoints and evaluating network interventions.<br/>
+      <sub><strong>Stack:</strong> Python · FastAPI · Next.js · Docker · Invariant-tested resilience &amp; ablation suite</sub>
+    </td>
+  </tr>
+</table>
 
-#### 2. [BriefReady](https://github.com/Shriram28Baskar/Brief_Ready) · [Live App](https://brief-ready-smoky.vercel.app) · [Evidence](https://brief-ready-smoky.vercel.app/evidence)
-**Turns messy client chats into verified project briefs—without inventing a single requirement.**
-- **The Problem:** Standard LLM summarizers hallucinate scope details or fall for prompt injections embedded in client messages.
-- **What I Built:** End-to-end scope extraction, gap-questioning, client sign-off, and change-request tracking (`Next.js 16`, `React 19`, `TypeScript`, `Vercel AI SDK 7`, `Gemini`, `Zod`) with an AI-to-rules fallback.
-- **Verified Proof:** **100% quote fidelity** across evaluation runs, prompt-injection rejection panel, **817 unit tests** + **175 Playwright E2E tests** (desktop & mobile, WCAG 2.2 AA / Lighthouse Accessibility 100).
-
-#### 3. [Scam Second Opinion](https://github.com/Shriram28Baskar/Scam_Second_Opinion) · [Web Checker](https://scam-second-opinion-two.vercel.app)
-**WhatsApp-first, multilingual scam verification for Indian families (English, Hindi & Tamil).**
-- **The Problem:** Elderly and non-English-first users get targeted by fake investment groups, malicious APKs, and phishing links with no fast way to verify claims.
-- **What I Built:** Multimodal message/screenshot/link/voice-note checker (`Next.js`, `TypeScript`, `Supabase`, `Gemini`, Telegram & WhatsApp Cloud APIs) that grounds verdicts in SEBI/RBI registries, domain age, Google Safe Browsing, and automated guardian alerts.
-- **Verified Proof:** Benchmarked via a reproducible **404-item multimodal evaluation harness** (`Vitest`, `PGlite` DB tests, `Playwright + axe` E2E).
-
-#### 4. [Proxy AI](https://github.com/Shriram28Baskar/Proxy_AI) *(Active Build — M0–M1b Complete, M2 In Progress)*
-**Voice-driven citizen portal agent with CaMeL-inspired Dual-LLM security and spoken consent.**
-- **The Problem:** General browser agents are slow, brittle on government portals, and vulnerable to indirect prompt injection on the pages they read.
-- **What I Built:** A skills-first Playwright executor paired with a **Privileged Planner** (never sees raw page text), a **Quarantined Extractor** (schema-constrained, toolless), and a standalone **Agent Intent Firewall (`aif`)** enforcing domain allowlists, provenance checks, and spoken confirmation on irreversible actions.
-- **Verified Progress:** **443+ passing tests** across LLM provider routing/caching (`LiteLLM`), sandboxed portal clones (`FastAPI`, `HTMX`, `SQLite`), UI-drift simulation, and default-deny Chromium browser policies.
-
-#### 5. [PromptAegis](https://github.com/Shriram28Baskar/PromptAegis_RI)
-**Deterministic post-generation tool governance gateway for autonomous AI agents.**
-- **What I Built:** Runtime interception layer (`FastAPI`, `React 18`, `Docker`) enforcing `RATE_LIMIT -> POLICY_DENY -> RBAC_DENY -> RISK_GATE -> ALLOW`, pre-execution payload normalization against obfuscated attacks, and cryptographic forensic audit logs.
-
-#### 6. [StudyBuddy](https://github.com/Shriram28Baskar/StudyBuddy) · [Route Resilience](https://github.com/Shriram28Baskar/route-resilience)
-- **StudyBuddy:** Full-stack RAG study assistant with adaptive MCQ-driven roadmap regeneration, burnout risk analytics, real-time collaboration, and CI/CD (`FastAPI`, `React 18`, `Firebase`, `Docker`).
-- **Route Resilience:** Urban road network graph-theoretic criticality and cascading-failure analysis built for **ISRO NNRMS PS4** (`FastAPI`, `Next.js`, `Docker`, invariant test suite).
+<details>
+<summary><strong>Product UI Preview — BriefReady (Live Production Screens)</strong></summary>
+<br/>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/Shriram28Baskar/Brief_Ready/main/docs/images/paste-screen.png" alt="BriefReady — Input & Analysis Screen" width="100%" />
+      <sub><strong>1. Messy Input → Grounded Extraction</strong></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/Shriram28Baskar/Brief_Ready/main/docs/images/trust-panel.png" alt="BriefReady — Trust & Injection Rejection Panel" width="100%" />
+      <sub><strong>2. Trust Panel &amp; Prompt-Injection Rejection</strong></sub>
+    </td>
+  </tr>
+</table>
+</details>
 
 ---
 
-### Core Engineering Stack
+### AI Security, Governance & Research
 
-| Area | Technologies & Practices |
+| Repository | Focus | Core Engineering |
+|---|---|---|
+| **[PromptAegis](https://github.com/Shriram28Baskar/PromptAegis_RI)** | Deterministic Tool Governance | Runtime interception (`RATE_LIMIT → POLICY_DENY → RBAC_DENY → RISK_GATE → ALLOW`), payload normalization, forensic audit trace (`FastAPI`, `React`, `Docker`) |
+| **[Adversary-in-the-Loop](https://github.com/Shriram28Baskar/Adversary-in-the-loop)** | Agent Security Evaluation | Architecture for converting SSH honeypot TTPs into MITRE ATT&amp;CK replayable scenarios with deterministic runtime guardrails |
+| **[PromptGuard (Aegis)](https://github.com/Shriram28Baskar/PromptGuard)** | Prompt-Injection Gateway | 48-hour hackathon AI decision-security gateway with reproducible benchmark runs (`FastAPI`, `Docker`) |
+| **[EaglesEye-AI](https://github.com/Shriram28Baskar/EaglesEye-AI)** | Clinical Alerting AI | Critical patient monitoring &amp; deterioration prediction prototype (`TypeScript`, `Vite`) |
+
+---
+
+### Engineering Principles & Technical Stack
+
+- **Security by Architecture:** Untrusted page/document content stays quarantined from privileged planners and irreversible tool calls (`Proxy AI`, `PromptAegis`, `BriefReady`).
+- **Verification Over Vibes:** Systems ship with adversarial corpora, property tests, E2E suites, and deterministic fallback modes when models degrade.
+- **Honest Metrics:** Reproducible evaluation harnesses, documented failure modes, and clear separation between validated claims and active prototypes.
+
+| Layer | Technologies |
 |---|---|
-| **Agent Architecture & Safety** | Dual-LLM / CaMeL Isolation · Tool Gateways · RBAC & Policy Rules · Prompt-Injection Defense · Provenance Tracking |
-| **LLMs, RAG & Multimodal** | Gemini · LiteLLM · Vercel AI SDK · Structured Outputs (`Pydantic v2`, `Zod`) · RAG Pipelines · Speech / Multimodal Flows |
-| **Evaluation & Verification** | `pytest` · `Vitest` · `Playwright` · `PGlite` · Adversarial Corpora · Reproducible Benchmark Harnesses · `GitHub Actions CI` |
-| **Backend, Data & Frontend** | `Python 3.11+` · `FastAPI` · `TypeScript` · `Next.js` · `React` · `SQLite` · `Supabase / PostgreSQL` · `Docker` |
-
----
-
-<div align="center">
-  <strong>Open to Applied AI Engineering roles & collaborations</strong><br/>
-  <a href="https://github.com/Shriram28Baskar?tab=repositories">Explore All Repositories</a>
-</div>
+| **AI & Agent Safety** | Dual-LLM / CaMeL Patterns · Tool Governance · Prompt-Injection Defense · RAG · Structured Outputs (`Pydantic v2`, `Zod`) · `LiteLLM` · `Vercel AI SDK` · `Gemini` |
+| **Evaluation & Quality** | `pytest` · `Vitest` · `Playwright` · `PGlite` · Adversarial Test Suites · `ruff` · `bandit` · `GitHub Actions CI` |
+| **Backend & Frontend** | `Python 3.11+` · `FastAPI` · `TypeScript` · `Next.js` · `React` · `SQLite` · `Supabase / PostgreSQL` · `Docker` |
