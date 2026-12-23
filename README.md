@@ -10,7 +10,7 @@ I build LLM systems that have to show their working. My agent firewall let **0 o
 
 **Recognition**
 - Team Lead, **Special Category Winner**: Rush 24-Hour National Hackathon 2026
-- Team Lead, **Best Industrial Innovation Choice Award**: Industry Innovation Hackathon 2026 (national level)
+- Team Lead, **Best Industrial Innovation Choice Award**: Industry Innovation Hackathon 2026
 - **1st Prize**: Build Your 1st AI Automation with n8n
 
 [LinkedIn](https://www.linkedin.com/in/shriram-baskaran/) · [shrirambaskaran21@gmail.com](mailto:shrirambaskaran21@gmail.com) · Chennai, India
