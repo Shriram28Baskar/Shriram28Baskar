@@ -1,9 +1,9 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/header-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Shriram Baskaran, Applied AI Engineer, Chennai, India. I build the checks that sit between AI models and the real world.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Shriram Baskaran, Applied AI Engineer, Chennai, India. I build the checks that sit between AI models and the real world.">
 </picture>
 
 I build LLM systems that have to show their working. My agent firewall let **0 of 20** prompt-injection attacks through in its benchmark. My test checker catches AI coding agents weakening the tests that judge them. My apps say *"to be confirmed"* rather than guess. Each project ships with the evaluation behind its claims, including where it falls short.
