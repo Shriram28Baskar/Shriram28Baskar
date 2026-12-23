@@ -151,7 +151,7 @@ def card(c, p):
     if "rows" in c:
         label += " " + c["chart"] + ": " + "; ".join(f"{r[0]} {r[1]} of {r[2]}" for r in c["rows"]) + "."
     b = [f'<rect x="1" y="1" width="{W - 2}" height="{h - 2}" rx="18" fill="{p["panel"]}" stroke="{p["line"]}" stroke-width="2"/>',
-         t(48, 70, f'{c["n"]}  ·  {c["area"]}', 18, p["muted"], 600, MONO, extra=' letter-spacing="2"'),
+         t(48, 70, f'{c["n"]}  ·  {c["area"]}' if c["n"] else c["area"], 18, p["muted"], 600, MONO, extra=' letter-spacing="2"'),
          t(46, 132, c["title"], 50, p["text"], 700, extra=' letter-spacing="-0.8"')]
     for i, line in enumerate(c["pitch"]):
         b.append(t(48, 184 + i * 36, line, 25, p["text"]))
@@ -247,6 +247,22 @@ def card_mobile(c, p):
     return svg(h, label, "".join(b), w=MW)
 
 
+REPOS = {"proxy-ai": "Proxy_AI", "provecode": "provecode", "briefready": "Brief_Ready",
+         "scam-second-opinion": "Scam_Second_Opinion", "studybuddy": "StudyBuddy"}
+
+
+def social(c, p):
+    """1280x640 repository social preview: the card, framed by name and repo URL."""
+    inner = card(dict(c, n=""), p)
+    inner = inner[inner.index(">", inner.index("<svg")) + 1: inner.rindex("</svg>")]
+    b = [f'<rect width="1280" height="640" fill="{p["bg"]}"/>',
+         f'<rect x="40" y="58" width="16" height="16" rx="3" fill="none" stroke="{p["allow"]}" stroke-width="2.5"/>',
+         t(70, 74, "SHRIRAM BASKARAN  ·  APPLIED AI ENGINEER", 22, p["muted"], 600, MONO, extra=' letter-spacing="2"'),
+         f'<svg x="40" y="140" width="1200" height="360" viewBox="0 0 1200 360">{inner}</svg>',
+         t(40, 586, f'github.com/Shriram28Baskar/{REPOS[c["slug"]]}', 24, p["text"], 500, MONO)]
+    return svg(640, c["title"], "".join(b), w=1280).replace(f'width="1280" height="640" viewBox', 'width="1280" height="640" viewBox', 1)
+
+
 def main():
     OUT.mkdir(exist_ok=True)
     for scheme, p in PALETTE.items():
@@ -255,6 +271,9 @@ def main():
             (OUT / f'card-{c["slug"]}-{scheme}.svg').write_text(card(c, p), encoding="utf-8")
             (OUT / f'card-{c["slug"]}-mobile-{scheme}.svg').write_text(card_mobile(c, p), encoding="utf-8")
         (OUT / f"header-mobile-{scheme}.svg").write_text(header_mobile(p), encoding="utf-8")
+    (OUT / "social").mkdir(exist_ok=True)
+    for c in CARDS:
+        (OUT / "social" / f'{c["slug"]}.svg').write_text(social(c, PALETTE["dark"]), encoding="utf-8")
     print("wrote", sorted(x.name for x in OUT.glob("*.svg")))
 
 
