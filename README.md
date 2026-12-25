@@ -1,19 +1,28 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/hero-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Shriram Baskaran, Applied AI Engineer, Chennai, India. I build the checks that sit between AI models and the real world.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/motion/hero-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/motion/hero-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/motion/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/motion/hero-light.svg">
+  <img src="assets/motion/hero-light.svg" width="100%" alt="Shriram Baskaran, Applied AI Engineer, Chennai, India. I build the checks that sit between AI models and the real world.">
 </picture>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/shriram-baskaran/"><img src="https://img.shields.io/badge/LinkedIn-0B0F14?style=for-the-badge&logo=linkedin&logoColor=3DD6D0" alt="LinkedIn"></a>
+  <a href="mailto:shrirambaskaran21@gmail.com"><img src="https://img.shields.io/badge/Email-0B0F14?style=for-the-badge&logo=gmail&logoColor=3DD6D0" alt="Email"></a>
+  <a href="https://provecode.vercel.app"><img src="https://img.shields.io/badge/Live_demo-PROVECODE-0B0F14?style=for-the-badge&labelColor=3DD6D0&color=0B0F14" alt="PROVECODE live demo"></a>
+  <a href="https://brief-ready-smoky.vercel.app"><img src="https://img.shields.io/badge/Live_app-BriefReady-0B0F14?style=for-the-badge&labelColor=F5B841&color=0B0F14" alt="BriefReady live app"></a>
+  <a href="https://scam-second-opinion-two.vercel.app"><img src="https://img.shields.io/badge/Live_app-Scam_Second_Opinion-0B0F14?style=for-the-badge&labelColor=FF6B6B&color=0B0F14" alt="Scam Second Opinion live app"></a>
+</p>
 
 I build LLM systems that have to show their working. My agent firewall let **0 of 20** prompt-injection attacks through in its benchmark. My test checker catches AI coding agents weakening the tests that judge them. My apps say *"to be confirmed"* rather than guess. Each project ships with the evaluation behind its claims, including where it falls short.
 
-**Recognition**
-- Team Lead, **Special Category Winner**: Rush 24-Hour National Hackathon 2026
-- Team Lead, **Best Industrial Innovation Choice Award**: Industry Innovation Hackathon 2026
-- **1st Prize**: Build Your 1st AI Automation with n8n
-
-[LinkedIn](https://www.linkedin.com/in/shriram-baskaran/) · [shrirambaskaran21@gmail.com](mailto:shrirambaskaran21@gmail.com) · Chennai, India
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/motion/awards-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/motion/awards-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/motion/awards-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/motion/awards-light.svg">
+  <img src="assets/motion/awards-light.svg" width="100%" alt="Recognition: Team Lead, Special Category Winner, Rush 24-Hour National Hackathon 2026. Team Lead, Best Industrial Innovation Choice Award, Industry Innovation Hackathon 2026. 1st Prize, Build Your 1st AI Automation with n8n.">
+</picture>
 
 > Most of my project source code is private. This page explains what each project does, how it works and what it measured. Live demos are linked where they exist, and I'm happy to walk through any codebase on request.
 
@@ -30,11 +39,11 @@ I build LLM systems that have to show their working. My agent firewall let **0 o
 ### Proxy AI: a voice agent with a firewall in front of every browser action
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/card-proxy-ai-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/card-proxy-ai-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-proxy-ai-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/card-proxy-ai-light.svg">
-  <img src="assets/card-proxy-ai-light.svg" width="100%" alt="Proxy AI, agent security. A voice agent for government and bank portals with a firewall that checks every browser action. Injection attacks that succeeded: single-LLM agent 5 of 20, planner without firewall 3 of 20, Proxy with firewall 0 of 20.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/motion/card-proxy-ai-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/motion/card-proxy-ai-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/motion/card-proxy-ai-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/motion/card-proxy-ai-light.svg">
+  <img src="assets/motion/card-proxy-ai-light.svg" width="100%" alt="Proxy AI, agent security. A voice agent for government and bank portals with a firewall that checks every browser action. Injection attacks that succeeded: single-LLM agent 5 of 20, planner without firewall 3 of 20, Proxy with firewall 0 of 20.">
 </picture>
 
 A citizen says what they need, in Tamil or English: apply for a scholarship, report a lost ration card, update a bank mobile number. Proxy completes the task on the portal for them.
@@ -51,11 +60,11 @@ A citizen says what they need, in Tamil or English: apply for a scholarship, rep
 
 <a href="https://provecode.vercel.app">
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/card-provecode-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/card-provecode-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-provecode-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/card-provecode-light.svg">
-  <img src="assets/card-provecode-light.svg" width="100%" alt="PROVECODE, evaluation tooling. Catches AI coding agents that weaken tests even when the assertion count stays the same. Count-preserving weakenings caught on held-out cases: count-based baseline 7 of 37, PROVECODE 36 of 37.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/motion/card-provecode-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/motion/card-provecode-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/motion/card-provecode-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/motion/card-provecode-light.svg">
+  <img src="assets/motion/card-provecode-light.svg" width="100%" alt="PROVECODE, evaluation tooling. Catches AI coding agents that weaken tests even when the assertion count stays the same. Count-preserving weakenings caught on held-out cases: count-based baseline 7 of 37, PROVECODE 36 of 37.">
 </picture>
 </a>
 
@@ -77,11 +86,11 @@ A citizen says what they need, in Tamil or English: apply for a scholarship, rep
 
 <a href="https://brief-ready-smoky.vercel.app">
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/card-briefready-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/card-briefready-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-briefready-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/card-briefready-light.svg">
-  <img src="assets/card-briefready-light.svg" width="100%" alt="BriefReady, grounded LLM product. Turns client chats into a brief where every line is the client's own words or says To be confirmed. Vague wording stated as fact, out of 24: plain prompt 21, careful prompt 18, BriefReady 1.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/motion/card-briefready-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/motion/card-briefready-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/motion/card-briefready-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/motion/card-briefready-light.svg">
+  <img src="assets/motion/card-briefready-light.svg" width="100%" alt="BriefReady, grounded LLM product. Turns client chats into a brief where every line is the client's own words or says To be confirmed. Vague wording stated as fact, out of 24: plain prompt 21, careful prompt 18, BriefReady 1.">
 </picture>
 </a>
 
@@ -102,11 +111,11 @@ A citizen says what they need, in Tamil or English: apply for a scholarship, rep
 
 <a href="https://scam-second-opinion-two.vercel.app">
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/card-scam-second-opinion-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/card-scam-second-opinion-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-scam-second-opinion-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/card-scam-second-opinion-light.svg">
-  <img src="assets/card-scam-second-opinion-light.svg" width="100%" alt="Scam Second Opinion, multimodal, English, Hindi and Tamil. Calls something a scam only when an official source or rule proves it. Held-out test set of 312 items: scams flagged 230 of 230, benign messages called scam 0 of 82, benign messages not cleared 12 of 82.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/motion/card-scam-second-opinion-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/motion/card-scam-second-opinion-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/motion/card-scam-second-opinion-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/motion/card-scam-second-opinion-light.svg">
+  <img src="assets/motion/card-scam-second-opinion-light.svg" width="100%" alt="Scam Second Opinion, multimodal, English, Hindi and Tamil. Calls something a scam only when an official source or rule proves it. Held-out test set of 312 items: scams flagged 230 of 230, benign messages called scam 0 of 82, benign messages not cleared 12 of 82.">
 </picture>
 </a>
 
@@ -126,11 +135,11 @@ A citizen says what they need, in Tamil or English: apply for a scholarship, rep
 ### StudyBuddy: a study platform that answers from your own notes
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/card-studybuddy-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/card-studybuddy-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-studybuddy-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/card-studybuddy-light.svg">
-  <img src="assets/card-studybuddy-light.svg" width="100%" alt="StudyBuddy, retrieval-augmented generation. Answers from your own notes and rebuilds next week's study plan from quiz scores. Pipeline: PDF, DOCX, PPTX and XLSX files, 400-word chunks with 50 overlap, all-MiniLM-L6-v2 embeddings into ChromaDB, top 5 chunks to Groq Llama 3.1 8B.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/motion/card-studybuddy-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/motion/card-studybuddy-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/motion/card-studybuddy-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/motion/card-studybuddy-light.svg">
+  <img src="assets/motion/card-studybuddy-light.svg" width="100%" alt="StudyBuddy, retrieval-augmented generation. Answers from your own notes and rebuilds next week's study plan from quiz scores. Pipeline: PDF, DOCX, PPTX and XLSX files, 400-word chunks with 50 overlap, all-MiniLM-L6-v2 embeddings into ChromaDB, top 5 chunks to Groq Llama 3.1 8B.">
 </picture>
 
 - **Problem:** students re-read material with no feedback on what they haven't covered.
@@ -197,6 +206,16 @@ Built in 30 hours for ISRO NNRMS problem statement 4 (PS4). It models a city's r
 
 ## Stack
 
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/motion/stack-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/motion/stack-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/motion/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/motion/stack-light.svg">
+  <img src="assets/motion/stack-light.svg" width="100%" alt="Stack: LLM systems, agents and security, evaluation, machine learning, backend and data, frontend, languages and tooling. The same list is in the table below.">
+</picture>
+
+<details><summary>Stack as text</summary><br>
+
 | Area | What I use |
 |---|---|
 | **LLM systems** | RAG · Sentence Transformers · ChromaDB · Groq · Gemini · LiteLLM · Vercel AI SDK · structured outputs (Pydantic, Zod) |
@@ -208,6 +227,16 @@ Built in 30 hours for ISRO NNRMS problem statement 4 (PS4). It models a city's r
 | **Languages** | Python · TypeScript · Java · SQL · C |
 | **Tooling** | Git · GitHub Actions · Docker · Linux · Windows |
 
+</details>
+
 ## Contact
 
 Open to Applied AI engineering roles. The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/shriram-baskaran/) or [email](mailto:shrirambaskaran21@gmail.com). Code walkthroughs are available on request.
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/motion/footer-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/motion/footer-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/motion/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/motion/footer-light.svg">
+  <img src="assets/motion/footer-light.svg" width="100%" alt="Open to Applied AI engineering roles: agent safety, grounded LLM systems and evaluation.">
+</picture>
