@@ -144,7 +144,32 @@ CARDS = [
 ]
 
 
-def card(c, p):
+CARD_MOTION = (
+    "<style>"
+    ".bar{transform-box:fill-box;transform-origin:left center;"
+    "animation:grow 1.1s cubic-bezier(.2,.8,.2,1) backwards}"
+    "@keyframes grow{from{transform:scaleX(0)}}"
+    ".glow{animation:glow 2.6s ease-in-out infinite}"
+    "@keyframes glow{0%,100%{opacity:1}50%{opacity:.55}}"
+    ".scan{animation:scan 6s ease-in-out infinite}"
+    "@keyframes scan{0%{transform:translateX(-160px)}60%,100%{transform:translateX(560px)}}"
+    ".step{animation:fade .6s ease-out backwards}"
+    "@keyframes fade{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:none}}"
+    "@media (prefers-reduced-motion: reduce){.bar,.step{animation:none;transform:none;opacity:1}"
+    ".glow,.scan{animation:none}.scan{opacity:0}}"
+    "</style>")
+
+
+def _scan(p, x, y, w, h, cid):
+    """A soft light band that sweeps across the result panel."""
+    return (f'<defs><clipPath id="{cid}"><rect x="{x}" y="{y}" width="{w}" height="{h}" rx="14"/></clipPath>'
+            f'<linearGradient id="{cid}g" x1="0" x2="1"><stop offset="0" stop-color="{p["allow"]}" stop-opacity="0"/>'
+            f'<stop offset=".5" stop-color="{p["allow"]}" stop-opacity=".10"/>'
+            f'<stop offset="1" stop-color="{p["allow"]}" stop-opacity="0"/></linearGradient></defs>'
+            f'<g clip-path="url(#{cid})"><rect class="scan" x="{x}" y="{y}" width="140" height="{h}" fill="url(#{cid}g)"/></g>')
+
+
+def card(c, p, animate=False):
     h = 360
     rx0, rw = 668, 486  # right panel
     label = f'{c["title"]}: {" ".join(c["pitch"])}'
@@ -159,9 +184,11 @@ def card(c, p):
     b.append(t(48, 326, c["stack"], 18, p["muted"], 500, MONO))
     # right panel: verdict + real result
     b.append(f'<rect x="{rx0}" y="24" width="{rw}" height="{h - 48}" rx="14" fill="{p["inset"]}" stroke="{p["line"]}" stroke-width="1.5"/>')
+    if animate:
+        b.append(_scan(p, rx0, 24, rw, h - 48, "sc"))
     vlab, vcol = c["verdict"]
     s, _ = chip(rx0 + 24, 46, vlab, p[vcol], 17)
-    b.append(s)
+    b.append(f'<g class="glow">{s}</g>' if animate else s)
     b.append(t(rx0 + 24, 124, c["chart"], 17, p["muted"], 500))
     if "rows" in c:
         bx, bw = rx0 + 206, 140
@@ -171,16 +198,18 @@ def card(c, p):
             b.append(t(rx0 + 24, y + 17, lab, 18, p["text"] if hl else p["muted"], 700 if hl else 400))
             b.append(f'<rect x="{bx}" y="{y}" width="{bw}" height="22" rx="5" fill="{p["track"]}"/>')
             if num:
-                b.append(f'<rect x="{bx}" y="{y}" width="{max(6, round(bw * num / den))}" height="22" rx="5" fill="{col}"/>')
+                b.append(f'<rect x="{bx}" y="{y}" width="{max(6, round(bw * num / den))}" height="22" rx="5" fill="{col}"'
+                         + (f' class="bar" style="animation-delay:{0.3 + i * 0.18:.2f}s"/>' if animate else '/>'))
             b.append(t(rx0 + rw - 24, y + 18, f"{num} / {den}", 19, col if hl else p["muted"],
                        700, MONO, "end"))
     else:
         for i, step in enumerate(c["flow"]):
             y = 138 + i * 38
-            b.append(f'<rect x="{rx0 + 24}" y="{y}" width="{rw - 48}" height="30" rx="7" fill="none" stroke="{p[vcol] if i == 3 else p["line"]}" stroke-width="1.5"/>')
-            b.append(t(rx0 + 40, y + 21, step, 17, p["text"], 500, MONO))
+            g = (f'<rect x="{rx0 + 24}" y="{y}" width="{rw - 48}" height="30" rx="7" fill="none" stroke="{p[vcol] if i == 3 else p["line"]}" stroke-width="1.5"/>'
+                 + t(rx0 + 40, y + 21, step, 17, p["text"], 500, MONO))
+            b.append(f'<g class="step" style="animation-delay:{0.3 + i * 0.35:.2f}s">{g}</g>' if animate else g)
     b.append(t(rx0 + 24, h - 44, c["source"], 15, p["muted"], 400, MONO))
-    return svg(h, label, "".join(b))
+    return svg(h, label, "".join(b), CARD_MOTION if animate else "")
 
 
 # ---- Mobile variants (600 wide): same palette and type, stacked, larger relative text.
@@ -208,7 +237,7 @@ def header_mobile(p):
     return svg(h, label, "".join(b), w=MW)
 
 
-def card_mobile(c, p):
+def card_mobile(c, p, animate=False):
     rows = c.get("rows")
     n = len(rows) if rows else len(c["flow"])
     top = 236
@@ -223,9 +252,11 @@ def card_mobile(c, p):
     for i, line in enumerate(c["pitch"]):
         b.append(t(30, 148 + i * 30, line, 20, p["text"]))
     b.append(f'<rect x="20" y="{top}" width="{MW - 40}" height="{h - top - 20}" rx="12" fill="{p["inset"]}" stroke="{p["line"]}" stroke-width="1.5"/>')
+    if animate:
+        b.append(_scan(p, 20, top, MW - 40, h - top - 20, "sc"))
     vlab, vcol = c["verdict"]
     sv, _ = chip(38, top + 18, vlab, p[vcol], 16)
-    b.append(sv)
+    b.append(f'<g class="glow">{sv}</g>' if animate else sv)
     b.append(t(38, top + 88, c["chart"].split("  (")[0], 17, p["muted"], 500))
     y0 = top + 112
     if rows:
@@ -236,15 +267,17 @@ def card_mobile(c, p):
             b.append(t(38, y + 17, lab, 18, p["text"] if hl else p["muted"], 700 if hl else 400))
             b.append(f'<rect x="{bx}" y="{y}" width="{bw}" height="22" rx="5" fill="{p["track"]}"/>')
             if num:
-                b.append(f'<rect x="{bx}" y="{y}" width="{max(6, round(bw * num / den))}" height="22" rx="5" fill="{col}"/>')
+                b.append(f'<rect x="{bx}" y="{y}" width="{max(6, round(bw * num / den))}" height="22" rx="5" fill="{col}"'
+                         + (f' class="bar" style="animation-delay:{0.3 + i * 0.18:.2f}s"/>' if animate else '/>'))
             b.append(t(MW - 38, y + 18, f"{num} / {den}", 18, col if hl else p["muted"], 700, MONO, "end"))
     else:
         for i, step in enumerate(c["flow"]):
             y = y0 + i * 38
-            b.append(f'<rect x="38" y="{y}" width="{MW - 76}" height="30" rx="7" fill="none" stroke="{p[vcol] if i == 3 else p["line"]}" stroke-width="1.5"/>')
-            b.append(t(52, y + 21, step, 16, p["text"], 500, MONO))
+            g = (f'<rect x="38" y="{y}" width="{MW - 76}" height="30" rx="7" fill="none" stroke="{p[vcol] if i == 3 else p["line"]}" stroke-width="1.5"/>'
+                 + t(52, y + 21, step, 16, p["text"], 500, MONO))
+            b.append(f'<g class="step" style="animation-delay:{0.3 + i * 0.35:.2f}s">{g}</g>' if animate else g)
     b.append(t(38, h - 40, c["source"], 13, p["muted"], 400, MONO))
-    return svg(h, label, "".join(b), w=MW)
+    return svg(h, label, "".join(b), CARD_MOTION if animate else "", w=MW)
 
 
 REPOS = {"proxy-ai": "Proxy_AI", "provecode": "provecode", "briefready": "Brief_Ready",
