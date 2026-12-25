@@ -297,17 +297,12 @@ def social(c, p):
 
 
 def main():
-    OUT.mkdir(exist_ok=True)
-    for scheme, p in PALETTE.items():
-        (OUT / f"hero-{scheme}.svg").write_text(header(p), encoding="utf-8")
-        for c in CARDS:
-            (OUT / f'card-{c["slug"]}-{scheme}.svg').write_text(card(c, p), encoding="utf-8")
-            (OUT / f'card-{c["slug"]}-mobile-{scheme}.svg').write_text(card_mobile(c, p), encoding="utf-8")
-        (OUT / f"hero-mobile-{scheme}.svg").write_text(header_mobile(p), encoding="utf-8")
-    (OUT / "social").mkdir(exist_ok=True)
+    # The README's header and cards are animated and built by build_motion.py into assets/motion/.
+    # This script now writes only the static repository social previews.
+    (OUT / "social").mkdir(parents=True, exist_ok=True)
     for c in CARDS:
         (OUT / "social" / f'{c["slug"]}.svg').write_text(social(c, PALETTE["dark"]), encoding="utf-8")
-    print("wrote", sorted(x.name for x in OUT.glob("*.svg")))
+    print("wrote", sorted(x.name for x in (OUT / "social").glob("*.svg")))
 
 
 if __name__ == "__main__":
