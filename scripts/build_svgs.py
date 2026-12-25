@@ -1,4 +1,6 @@
-"""Build the profile's SVGs (header + project cards) in light and dark.
+"""Shared SVG helpers and project cards, plus the static repository social previews.
+
+build_motion.py imports the cards from here and builds the animated README assets.
 
 Standard library only. Run from the repo root:  python scripts/build_svgs.py
 Every number on a card is copied from the project's own committed results;
@@ -46,49 +48,6 @@ def svg(h, label, body, style="", w=W):
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" '
             f'role="img" aria-label="{escape(label)}"><title>{escape(label)}</title>'
             f'{style}{body}</svg>\n')
-
-
-def header(p):
-    h = 400
-    label = ("Shriram Baskaran, Applied AI Engineer, Chennai. I build the checks that sit "
-             "between AI models and the real world.")
-    style = (
-        "<style>"
-        ".pulse{animation:flow 5s ease-in-out infinite}"
-        "@keyframes flow{0%{transform:translateX(0);opacity:0}6%{opacity:1}"
-        "30%{transform:translateX(132px);opacity:1}34%{opacity:0}"
-        "62%{transform:translateX(552px);opacity:0}66%{opacity:1}"
-        "92%{transform:translateX(662px);opacity:1}100%{transform:translateX(662px);opacity:0}}"
-        "@media (prefers-reduced-motion: reduce){.pulse{animation:none;opacity:0}}"
-        "</style>")
-    b = [f'<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">'
-         f'<circle cx="2" cy="2" r="1.2" fill="{p["grid"]}"/></pattern>'
-         f'<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto">'
-         f'<path d="M0 0L10 5L0 10z" fill="{p["muted"]}"/></marker></defs>',
-         f'<rect x="1" y="1" width="{W - 2}" height="{h - 2}" rx="18" fill="{p["panel"]}" stroke="{p["line"]}" stroke-width="2"/>',
-         f'<rect x="1" y="1" width="{W - 2}" height="{h - 2}" rx="18" fill="url(#dots)"/>',
-         t(56, 74, "CHENNAI, INDIA  ·  RAISED IN MUSCAT, OMAN", 19, p["muted"], 600, MONO, extra=' letter-spacing="2"'),
-         t(52, 154, "Shriram Baskaran", 78, p["text"], 700, extra=' letter-spacing="-1.5"'),
-         t(56, 210, "Applied AI Engineer", 36, p["allow"], 600),
-         t(56, 260, "I build the checks that sit between AI models and the real world.", 28, p["text"], 400)]
-    # Trust-boundary strip: input -> boundary (ALLOW / CONFIRM / BLOCK) -> action
-    y = 304
-    b.append(f'<rect x="56" y="{y}" width="242" height="60" rx="10" fill="{p["inset"]}" stroke="{p["line"]}" stroke-width="1.5" stroke-dasharray="6 5"/>')
-    b.append(t(177, y + 37, "untrusted input", 20, p["muted"], 500, MONO, "middle"))
-    b.append(f'<line x1="300" y1="{y + 30}" x2="428" y2="{y + 30}" stroke="{p["muted"]}" stroke-width="2" marker-end="url(#arr)"/>')
-    b.append(f'<rect x="432" y="{y - 8}" width="420" height="76" rx="12" fill="{p["inset"]}" stroke="{p["allow"]}" stroke-width="2"/>')
-    verdicts = (("ALLOW", p["allow"]), ("CONFIRM", p["confirm"]), ("BLOCK", p["block"]))
-    total = sum(chip(0, 0, lab, col, 17)[1] for lab, col in verdicts) + 14 * 2
-    cx = 432 + (420 - total) / 2
-    for lab, col in verdicts:
-        s, w = chip(cx, y + 12, lab, col, 17)
-        b.append(s)
-        cx += w + 14
-    b.append(f'<line x1="852" y1="{y + 30}" x2="960" y2="{y + 30}" stroke="{p["muted"]}" stroke-width="2" marker-end="url(#arr)"/>')
-    b.append(f'<rect x="964" y="{y}" width="180" height="60" rx="10" fill="{p["inset"]}" stroke="{p["line"]}" stroke-width="1.5"/>')
-    b.append(t(1054, y + 37, "safe action", 20, p["text"], 600, MONO, "middle"))
-    b.append(f'<circle class="pulse" cx="300" cy="{y + 30}" r="6" fill="{p["allow"]}"/>')
-    return svg(h, label, "".join(b), style)
 
 
 CARDS = [
@@ -214,27 +173,6 @@ def card(c, p, animate=False):
 
 # ---- Mobile variants (600 wide): same palette and type, stacked, larger relative text.
 MW = 600
-
-
-def header_mobile(p):
-    h = 372
-    label = ("Shriram Baskaran, Applied AI Engineer, Chennai. I build the checks that sit "
-             "between AI models and the real world.")
-    b = [f'<rect x="1" y="1" width="{MW - 2}" height="{h - 2}" rx="16" fill="{p["panel"]}" stroke="{p["line"]}" stroke-width="2"/>',
-         t(32, 54, "CHENNAI, INDIA · RAISED IN MUSCAT, OMAN", 15, p["muted"], 600, MONO, extra=' letter-spacing="1"'),
-         t(30, 118, "Shriram Baskaran", 56, p["text"], 700, extra=' letter-spacing="-1"'),
-         t(32, 162, "Applied AI Engineer", 30, p["allow"], 600),
-         t(32, 212, "I build the checks that sit between", 25, p["text"]),
-         t(32, 246, "AI models and the real world.", 25, p["text"])]
-    b.append(f'<rect x="32" y="280" width="{MW - 64}" height="60" rx="12" fill="{p["inset"]}" stroke="{p["allow"]}" stroke-width="2"/>')
-    verdicts = (("ALLOW", p["allow"]), ("CONFIRM", p["confirm"]), ("BLOCK", p["block"]))
-    total = sum(chip(0, 0, lab, col, 17)[1] for lab, col in verdicts) + 14 * 2
-    cx = (MW - total) / 2
-    for lab, col in verdicts:
-        sv, w = chip(cx, 292, lab, col, 17)
-        b.append(sv)
-        cx += w + 14
-    return svg(h, label, "".join(b), w=MW)
 
 
 def card_mobile(c, p, animate=False):
